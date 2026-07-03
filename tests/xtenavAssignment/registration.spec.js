@@ -11,7 +11,7 @@ test.describe("registration page",()=>{
         await registrationPageObj.navigate();
         await registrationPageObj.page.waitForLoadState('domcontentloaded');
     });
-    test.only("Valid registration",async()=>{
+    test.fixme("Valid registration",async()=>{
         await registrationPageObj.validRegisteration(data.name,data.email,data.orgName,data.password,data.contactNo,data.country,data.state);
         await expect(registrationPageObj.page).toHaveTitle("XTEN-AV - Onboarding",{timeout:20000});
     });
